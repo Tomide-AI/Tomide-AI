@@ -1,4 +1,4 @@
-# Hi, I'm Ayotomide Oluwatobi 👋
+# Hi, I'm Excel Ayotomide 👋
 
 Computer Science student at Covenant University, building hands-on **cybersecurity** projects in Python and Node.js. I like understanding how attacks work so I can build the defences.
 
